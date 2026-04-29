@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rigmors Konfirmation – 2. maj 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #c9a96e;
+    --gold-light: #e8d4a8;
+    --cream: #fdf8f0;
+    --warm-white: #fffef9;
+    --sage: #8a9e85;
+    --blush: #e8c4c4;
+    --deep: #3a3028;
+    --text: #4a3f35;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: var(--warm-white);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(201,169,110,0.13) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 40% at 80% 100%, rgba(138,158,133,0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 50% at 10% 90%, rgba(232,196,196,0.15) 0%, transparent 60%);
+  }
+
+  /* Decorative botanical SVG corners */
+  .corner {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    opacity: 0.55;
+  }
+  .corner-tl { top: 0; left: 0; transform: rotate(0deg); }
+  .corner-tr { top: 0; right: 0; transform: scaleX(-1); }
+  .corner-bl { bottom: 0; left: 0; transform: scaleY(-1); }
+  .corner-br { bottom: 0; right: 0; transform: rotate(180deg); }
+
+  .hero-tag {
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    font-size: 0.75rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+    animation: fadeUp 1s ease both;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(3.2rem, 9vw, 7rem);
+    line-height: 1.05;
+    color: var(--deep);
+    letter-spacing: -0.01em;
+    animation: fadeUp 1s 0.15s ease both;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-date {
+    margin-top: 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--sage);
+    letter-spacing: 0.05em;
+    animation: fadeUp 1s 0.3s ease both;
+  }
+
+  .divider {
+    width: 80px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 28px auto;
+    animation: fadeUp 1s 0.45s ease both;
+  }
+
+  .hero-sub {
+    font-size: 0.9rem;
+    font-weight: 300;
+    letter-spacing: 0.08em;
+    color: var(--text);
+    opacity: 0.75;
+    max-width: 380px;
+    line-height: 1.8;
+    animation: fadeUp 1s 0.55s ease both;
+  }
+
+  .scroll-cta {
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    animation: fadeUp 1s 0.7s ease both;
+  }
+
+  .scroll-cta span {
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .scroll-arrow {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: pulse-arrow 2s infinite;
+  }
+
+  @keyframes pulse-arrow {
+    0%, 100% { opacity: 0.4; transform: scaleY(1); }
+    50% { opacity: 1; transform: scaleY(1.15); }
+  }
+
+  /* ── FORM SECTION ── */
+  .section {
+    padding: 80px 20px;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .section-header .label {
+    font-size: 0.72rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .section-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--deep);
+    line-height: 1.2;
+  }
+
+  .section-header h2 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  /* Form */
+  .form-card {
+    background: var(--warm-white);
+    border: 1px solid rgba(201,169,110,0.2);
+    border-radius: 2px;
+    padding: 48px 40px;
+    position: relative;
+  }
+
+  .form-card::before {
+    content: '';
+    position: absolute;
+    top: 8px; left: 8px; right: 8px; bottom: 8px;
+    border: 1px solid rgba(201,169,110,0.08);
+    border-radius: 1px;
+    pointer-events: none;
+  }
+
+  .field {
+    margin-bottom: 28px;
+  }
+
+  .field label {
+    display: block;
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .field input,
+  .field textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(58,48,40,0.2);
+    padding: 10px 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 300;
+    color: var(--deep);
+    outline: none;
+    transition: border-color 0.3s;
+    resize: none;
+  }
+
+  .field input::placeholder,
+  .field textarea::placeholder {
+    color: rgba(58,48,40,0.3);
+    font-style: italic;
+  }
+
+  .field input:focus,
+  .field textarea:focus {
+    border-bottom-color: var(--gold);
+  }
+
+  /* Photo upload */
+  .upload-zone {
+    border: 1px dashed rgba(201,169,110,0.4);
+    border-radius: 2px;
+    padding: 36px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    background: rgba(201,169,110,0.02);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .upload-zone:hover {
+    border-color: var(--gold);
+    background: rgba(201,169,110,0.05);
+  }
+
+  .upload-zone.dragover {
+    border-color: var(--gold);
+    background: rgba(201,169,110,0.08);
+  }
+
+  .upload-icon {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto 14px;
+    opacity: 0.5;
+  }
+
+  .upload-zone p {
+    font-size: 0.85rem;
+    color: var(--text);
+    opacity: 0.6;
+    line-height: 1.7;
+  }
+
+  .upload-zone strong {
+    color: var(--gold);
+    font-weight: 400;
+  }
+
+  #fileInput { display: none; }
+
+  .preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    gap: 10px;
+    margin-top: 16px;
+  }
+
+  .preview-item {
+    aspect-ratio: 1;
+    border-radius: 1px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(201,169,110,0.2);
+  }
+
+  .preview-item img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+  }
+
+  .preview-item .remove-btn {
+    position: absolute;
+    top: 4px; right: 4px;
+    background: rgba(58,48,40,0.7);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 20px; height: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    line-height: 1;
+  }
+
+  /* Submit */
+  .btn-submit {
+    width: 100%;
+    margin-top: 36px;
+    padding: 18px;
+    background: var(--deep);
+    color: var(--gold-light);
+    border: none;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-submit::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+    z-index: 0;
+  }
+
+  .btn-submit:hover::before { transform: scaleX(1); }
+  .btn-submit:hover { color: var(--deep); }
+  .btn-submit span { position: relative; z-index: 1; }
+
+  /* ── SUCCESS TOAST ── */
+  .toast {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--deep);
+    color: var(--gold-light);
+    padding: 16px 36px;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    opacity: 0;
+    transition: all 0.4s ease;
+    z-index: 100;
+    border-top: 2px solid var(--gold);
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* ── ENTRIES ── */
+  .entries-section {
+    background: var(--deep);
+    padding: 80px 20px;
+  }
+
+  .entries-inner {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .entries-section .section-header .label { color: var(--gold); }
+  .entries-section .section-header h2 { color: var(--gold-light); }
+  .entries-section .divider {
+    background: linear-gradient(90deg, transparent, rgba(201,169,110,0.4), transparent);
+  }
+
+  .entries-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 48px;
+  }
+
+  .entry-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,169,110,0.15);
+    padding: 32px 28px;
+    position: relative;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .entry-card::after {
+    content: '❝';
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    font-size: 2rem;
+    color: rgba(201,169,110,0.15);
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .entry-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .entry-msg {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(253,248,240,0.75);
+    line-height: 1.75;
+    margin-bottom: 16px;
+  }
+
+  .entry-time {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(201,169,110,0.4);
+  }
+
+  .entry-photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 16px;
+  }
+
+  .entry-photos img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border: 1px solid rgba(201,169,110,0.2);
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+
+  .entry-photos img:hover { transform: scale(1.05); }
+
+  .empty-state {
+    text-align: center;
+    color: rgba(201,169,110,0.35);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    padding: 40px;
+  }
+
+  /* ── LIGHTBOX ── */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(20,16,12,0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+
+  .lightbox.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .lightbox img {
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border: 1px solid rgba(201,169,110,0.2);
+  }
+
+  .lightbox-close {
+    position: absolute;
+    top: 24px; right: 32px;
+    color: var(--gold);
+    font-size: 1.8rem;
+    cursor: pointer;
+    line-height: 1;
+    background: none;
+    border: none;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--deep);
+    border-top: 1px solid rgba(201,169,110,0.12);
+    padding: 32px 20px;
+    text-align: center;
+  }
+
+  footer p {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(201,169,110,0.3);
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .form-card { padding: 32px 24px; }
+    .entries-grid { grid-template-columns: 1fr; }
+  }
+  /* ── LOCK SCREEN ── */
+  #lockScreen {
+    position: fixed;
+    inset: 0;
+    background: var(--warm-white);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 24px;
+    overflow: hidden;
+  }
+
+  #lockScreen::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 70% 50% at 50% 0%, rgba(201,169,110,0.12) 0%, transparent 70%),
+      radial-gradient(ellipse 50% 40% at 90% 100%, rgba(138,158,133,0.1) 0%, transparent 60%);
+  }
+
+  .lock-inner { position: relative; z-index: 1; max-width: 360px; width: 100%; }
+
+  .lock-tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  .lock-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(2.4rem, 7vw, 4rem);
+    color: var(--deep);
+    line-height: 1.1;
+    margin-bottom: 6px;
+  }
+
+  .lock-title em { font-style: italic; color: var(--gold); }
+
+  .lock-date {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--sage);
+    margin-bottom: 36px;
+  }
+
+  .lock-divider {
+    width: 60px; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0 auto 36px;
+  }
+
+  .lock-prompt {
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(58,48,40,0.5);
+    margin-bottom: 20px;
+  }
+
+  /* PIN dots */
+  .pin-display {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .pin-dot {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,169,110,0.5);
+    background: transparent;
+    transition: all 0.2s;
+  }
+
+  .pin-dot.filled {
+    background: var(--gold);
+    border-color: var(--gold);
+    transform: scale(1.1);
+  }
+
+  .pin-dot.error {
+    background: #c0695a;
+    border-color: #c0695a;
+    animation: shake-dot 0.4s ease;
+  }
+
+  @keyframes shake-dot {
+    0%,100%{transform:translateX(0)}
+    20%{transform:translateX(-5px)}
+    40%{transform:translateX(5px)}
+    60%{transform:translateX(-3px)}
+    80%{transform:translateX(3px)}
+  }
+
+  /* Numpad */
+  .numpad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  .num-btn {
+    aspect-ratio: 1;
+    background: transparent;
+    border: 1px solid rgba(201,169,110,0.22);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--deep);
+    cursor: pointer;
+    transition: all 0.15s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .num-btn:hover { background: rgba(201,169,110,0.08); border-color: var(--gold); }
+  .num-btn:active { background: rgba(201,169,110,0.15); transform: scale(0.95); }
+
+  .num-btn.del {
+    font-size: 1rem;
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    color: rgba(58,48,40,0.45);
+  }
+
+  .num-btn.zero { grid-column: 2; }
+
+  .lock-error {
+    margin-top: 18px;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #c0695a;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .lock-error.show { opacity: 1; }
+
+  #lockScreen.unlocking {
+    animation: lockFadeOut 0.6s ease forwards;
+  }
+
+  @keyframes lockFadeOut {
+    to { opacity: 0; pointer-events: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── LOCK SCREEN ── -->
+<div id="lockScreen">
+  <!-- Corners -->
+  <svg style="position:absolute;top:0;left:0;width:160px;height:160px;opacity:0.4" viewBox="0 0 200 200" fill="none">
+    <path d="M10,190 Q10,10 190,10" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+    <circle cx="20" cy="170" r="12" fill="none" stroke="#c9a96e" stroke-width="0.6"/>
+    <circle cx="40" cy="145" r="8" fill="none" stroke="#c9a96e" stroke-width="0.5"/>
+    <ellipse cx="60" cy="115" rx="10" ry="14" fill="none" stroke="#8a9e85" stroke-width="0.6" transform="rotate(-30 60 115)"/>
+  </svg>
+  <svg style="position:absolute;top:0;right:0;width:160px;height:160px;opacity:0.4;transform:scaleX(-1)" viewBox="0 0 200 200" fill="none">
+    <path d="M10,190 Q10,10 190,10" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+    <circle cx="20" cy="170" r="12" fill="none" stroke="#c9a96e" stroke-width="0.6"/>
+    <circle cx="40" cy="145" r="8" fill="none" stroke="#c9a96e" stroke-width="0.5"/>
+    <ellipse cx="60" cy="115" rx="10" ry="14" fill="none" stroke="#8a9e85" stroke-width="0.6" transform="rotate(-30 60 115)"/>
+  </svg>
+  <svg style="position:absolute;bottom:0;left:0;width:160px;height:160px;opacity:0.4;transform:scaleY(-1)" viewBox="0 0 200 200" fill="none">
+    <path d="M10,190 Q10,10 190,10" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+    <circle cx="20" cy="170" r="12" fill="none" stroke="#c9a96e" stroke-width="0.6"/>
+    <circle cx="40" cy="145" r="8" fill="none" stroke="#c9a96e" stroke-width="0.5"/>
+  </svg>
+  <svg style="position:absolute;bottom:0;right:0;width:160px;height:160px;opacity:0.4;transform:rotate(180deg)" viewBox="0 0 200 200" fill="none">
+    <path d="M10,190 Q10,10 190,10" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+    <circle cx="20" cy="170" r="12" fill="none" stroke="#c9a96e" stroke-width="0.6"/>
+    <circle cx="40" cy="145" r="8" fill="none" stroke="#c9a96e" stroke-width="0.5"/>
+  </svg>
+
+  <div class="lock-inner">
+    <p class="lock-tag">Konfirmation · 2. maj 2026</p>
+    <h1 class="lock-title">Kære <em>Rigmor</em></h1>
+    <p class="lock-date">Velkommen til gæstebogen</p>
+    <div class="lock-divider"></div>
+    <p class="lock-prompt">Indtast koden fra bordet</p>
+
+    <div class="pin-display" id="pinDisplay">
+      <div class="pin-dot" id="d0"></div>
+      <div class="pin-dot" id="d1"></div>
+      <div class="pin-dot" id="d2"></div>
+      <div class="pin-dot" id="d3"></div>
+    </div>
+
+    <div class="numpad">
+      <button class="num-btn" onclick="pinPress('1')">1</button>
+      <button class="num-btn" onclick="pinPress('2')">2</button>
+      <button class="num-btn" onclick="pinPress('3')">3</button>
+      <button class="num-btn" onclick="pinPress('4')">4</button>
+      <button class="num-btn" onclick="pinPress('5')">5</button>
+      <button class="num-btn" onclick="pinPress('6')">6</button>
+      <button class="num-btn" onclick="pinPress('7')">7</button>
+      <button class="num-btn" onclick="pinPress('8')">8</button>
+      <button class="num-btn" onclick="pinPress('9')">9</button>
+      <button class="num-btn zero" onclick="pinPress('0')">0</button>
+      <button class="num-btn del" onclick="pinDel()">⌫</button>
+    </div>
+
+    <p class="lock-error" id="lockError">Forkert kode – prøv igen</p>
+  </div>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <!-- Botanical corners (SVG inline) -->
+  <svg class="corner corner-tl" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M10,190 Q10,10 190,10" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+    <circle cx="20" cy="170" r="12" fill="none" stroke="#c9a96e" stroke-width="0.6"/>
+    <circle cx="40" cy="145" r="8" fill="none" stroke="#c9a96e" stroke-width="0.5"/>
+    <ellipse cx="60" cy="115" rx="10" ry="14" fill="none" stroke="#8a9e85" stroke-width="0.6" transform="rotate(-30 60 115)"/>
+    <ellipse cx="85" cy="85" rx="8" ry="12" fill="none" stroke="#8a9e85" stroke-width="0.5" transform="rotate(-50 85 85)"/>
+    <ellipse cx="110" cy="58" rx="6" ry="10" fill="none" stroke="#c9a96e" stroke-width="0.5" transform="rotate(-70 110 58)"/>
+    <circle cx="145" cy="35" r="5" fill="none" stroke="#e8c4c4" stroke-width="0.5"/>
+    <circle cx="168" cy="20" r="4" fill="none" stroke="#e8c4c4" stroke-width="0.4"/>
+    <path d="M30,155 Q50,130 70,110" stroke="#8a9e85" stroke-width="0.5" fill="none"/>
+    <path d="M65,108 Q75,95 90,80" stroke="#8a9e85" stroke-width="0.4" fill="none"/>
+  </svg>
+  <svg class="corner corner-tr" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M10,190 Q10,10 190,10" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+    <circle cx="20" cy="170" r="12" fill="none" stroke="#c9a96e" stroke-width="0.6"/>
+    <circle cx="40" cy="145" r="8" fill="none" stroke="#c9a96e" stroke-width="0.5"/>
+    <ellipse cx="60" cy="115" rx="10" ry="14" fill="none" stroke="#8a9e85" stroke-width="0.6" transform="rotate(-30 60 115)"/>
+    <ellipse cx="85" cy="85" rx="8" ry="12" fill="none" stroke="#8a9e85" stroke-width="0.5" transform="rotate(-50 85 85)"/>
+    <ellipse cx="110" cy="58" rx="6" ry="10" fill="none" stroke="#c9a96e" stroke-width="0.5" transform="rotate(-70 110 58)"/>
+    <circle cx="145" cy="35" r="5" fill="none" stroke="#e8c4c4" stroke-width="0.5"/>
+    <circle cx="168" cy="20" r="4" fill="none" stroke="#e8c4c4" stroke-width="0.4"/>
+  </svg>
+  <svg class="corner corner-bl" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M10,190 Q10,10 190,10" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+    <circle cx="20" cy="170" r="12" fill="none" stroke="#c9a96e" stroke-width="0.6"/>
+    <circle cx="40" cy="145" r="8" fill="none" stroke="#c9a96e" stroke-width="0.5"/>
+    <ellipse cx="60" cy="115" rx="10" ry="14" fill="none" stroke="#8a9e85" stroke-width="0.6" transform="rotate(-30 60 115)"/>
+  </svg>
+  <svg class="corner corner-br" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M10,190 Q10,10 190,10" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+    <circle cx="20" cy="170" r="12" fill="none" stroke="#c9a96e" stroke-width="0.6"/>
+    <circle cx="40" cy="145" r="8" fill="none" stroke="#c9a96e" stroke-width="0.5"/>
+    <ellipse cx="60" cy="115" rx="10" ry="14" fill="none" stroke="#8a9e85" stroke-width="0.6" transform="rotate(-30 60 115)"/>
+  </svg>
+
+  <div style="position:relative; z-index:1;">
+    <p class="hero-tag">Konfirmation · 2. maj 2026</p>
+    <h1>Kære <em>Rigmor</em></h1>
+    <p class="hero-date">En dag vi alle vil huske</p>
+    <div class="divider"></div>
+    <p class="hero-sub">Skriv en hilsen til konfirmanden og del dine favoritminder fra dagen</p>
+    <div class="scroll-cta">
+      <span>Skriv en hilsen</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FORM ── -->
+<section class="section">
+  <div class="section-header">
+    <span class="label">Din hilsen</span>
+    <h2>Skriv til <em>Rigmor</em></h2>
+  </div>
+  <div class="divider"></div>
+
+  <div class="form-card">
+    <div class="field">
+      <label>Dit navn</label>
+      <input type="text" id="nameInput" placeholder="Hvad hedder du?">
+    </div>
+
+    <div class="field">
+      <label>Din hilsen</label>
+      <textarea id="msgInput" rows="5" placeholder="Skriv dine varmeste ord til Rigmor …"></textarea>
+    </div>
+
+    <div class="field">
+      <label>Upload billeder (valgfrit)</label>
+      <div class="upload-zone" id="uploadZone">
+        <svg class="upload-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="4" y="28" width="36" height="12" rx="1" stroke="#c9a96e" stroke-width="1.2"/>
+          <path d="M22 6 L22 24 M14 14 L22 6 L30 14" stroke="#c9a96e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="14" y="14" width="16" height="10" rx="1" stroke="#8a9e85" stroke-width="0.7" fill="none"/>
+        </svg>
+        <p><strong>Klik for at vælge billeder</strong><br>eller træk og slip dem herind<br><span style="font-size:0.75rem;opacity:0.5;">JPG, PNG, WEBP · Max 10 MB pr. fil</span></p>
+        <input type="file" id="fileInput" accept="image/*" multiple>
+      </div>
+      <div class="preview-grid" id="previewGrid"></div>
+    </div>
+
+    <button class="btn-submit" id="submitBtn"><span>Send hilsen til Rigmor</span></button>
+  </div>
+</section>
+
+<!-- ── ENTRIES ── -->
+<section class="entries-section">
+  <div class="entries-inner">
+    <div class="section-header">
+      <span class="label">Gæstebogen</span>
+      <h2>Hilsner til <em>Rigmor</em></h2>
+    </div>
+    <div class="divider" style="background: linear-gradient(90deg, transparent, rgba(201,169,110,0.35), transparent);"></div>
+    <div class="entries-grid" id="entriesGrid">
+      <p class="empty-state">Ingen hilsner endnu — vær den første til at skrive!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>Rigmors Konfirmation · 2. maj 2026 · Lavet med kærlighed</p>
+</footer>
+
+<!-- ── TOAST ── -->
+<div class="toast" id="toast">Tak for din hilsen 🌿</div>
+
+<!-- ── LIGHTBOX ── -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lbClose">✕</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<script>
+  // ─── PIN LOCK ────────────────────────────────────────
+  const CORRECT_PIN = '2005'; // ← Skift koden her (4 cifre)
+  const SESSION_KEY = 'rigmor_unlocked';
+  let pinEntry = '';
+
+  function checkSession() {
+    if (sessionStorage.getItem(SESSION_KEY) === '1') unlock(true);
+  }
+
+  function pinPress(digit) {
+    if (pinEntry.length >= 4) return;
+    pinEntry += digit;
+    updateDots();
+    if (pinEntry.length === 4) setTimeout(checkPin, 180);
+  }
+
+  function pinDel() {
+    pinEntry = pinEntry.slice(0, -1);
+    updateDots();
+  }
+
+  function updateDots() {
+    for (let i = 0; i < 4; i++) {
+      const d = document.getElementById('d' + i);
+      d.classList.toggle('filled', i < pinEntry.length);
+      d.classList.remove('error');
+    }
+    document.getElementById('lockError').classList.remove('show');
+  }
+
+  function checkPin() {
+    if (pinEntry === CORRECT_PIN) {
+      sessionStorage.setItem(SESSION_KEY, '1');
+      unlock(false);
+    } else {
+      for (let i = 0; i < 4; i++) document.getElementById('d' + i).classList.add('error');
+      document.getElementById('lockError').classList.add('show');
+      setTimeout(() => { pinEntry = ''; updateDots(); }, 900);
+    }
+  }
+
+  function unlock(instant) {
+    const ls = document.getElementById('lockScreen');
+    if (instant) { ls.style.display = 'none'; }
+    else { ls.classList.add('unlocking'); setTimeout(() => ls.style.display = 'none', 600); }
+  }
+
+  // ─── State ───────────────────────────────────────────
+  const STORAGE_KEY = 'rigmor_gaestebog_v1';
+  let entries = [];
+  let selectedFiles = [];
+
+  // ─── Load from localStorage ───────────────────────────
+  function load() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      entries = raw ? JSON.parse(raw) : [];
+    } catch(e) { entries = []; }
+  }
+
+  function save() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(entries)); } catch(e) {}
+  }
+
+  // ─── Render entries ───────────────────────────────────
+  function renderEntries() {
+    const grid = document.getElementById('entriesGrid');
+    if (entries.length === 0) {
+      grid.innerHTML = '<p class="empty-state">Ingen hilsner endnu — vær den første til at skrive!</p>';
+      return;
+    }
+    grid.innerHTML = [...entries].reverse().map((e, i) => `
+      <div class="entry-card" style="animation-delay:${i * 0.07}s">
+        <div class="entry-name">${esc(e.name)}</div>
+        <div class="entry-msg">${esc(e.msg).replace(/\n/g,'<br>')}</div>
+        ${e.photos && e.photos.length ? `
+          <div class="entry-photos">
+            ${e.photos.map(src => `<img src="${src}" alt="Billede" onclick="openLightbox('${src}')">`).join('')}
+          </div>
+        ` : ''}
+        <div class="entry-time">${e.time}</div>
+      </div>
+    `).join('');
+  }
+
+  function esc(s) {
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  // ─── File upload ──────────────────────────────────────
+  const uploadZone = document.getElementById('uploadZone');
+  const fileInput  = document.getElementById('fileInput');
+  const previewGrid = document.getElementById('previewGrid');
+
+  uploadZone.addEventListener('click', () => fileInput.click());
+  uploadZone.addEventListener('dragover', e => { e.preventDefault(); uploadZone.classList.add('dragover'); });
+  uploadZone.addEventListener('dragleave', () => uploadZone.classList.remove('dragover'));
+  uploadZone.addEventListener('drop', e => {
+    e.preventDefault();
+    uploadZone.classList.remove('dragover');
+    handleFiles([...e.dataTransfer.files]);
+  });
+  fileInput.addEventListener('change', () => handleFiles([...fileInput.files]));
+
+  function handleFiles(files) {
+    files.filter(f => f.type.startsWith('image/')).forEach(file => {
+      if (file.size > 10 * 1024 * 1024) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        selectedFiles.push(ev.target.result);
+        renderPreviews();
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function renderPreviews() {
+    previewGrid.innerHTML = selectedFiles.map((src, i) => `
+      <div class="preview-item">
+        <img src="${src}" alt="">
+        <button class="remove-btn" onclick="removeFile(${i})">✕</button>
+      </div>
+    `).join('');
+  }
+
+  window.removeFile = function(i) {
+    selectedFiles.splice(i, 1);
+    renderPreviews();
+  };
+
+  // ─── Submit ───────────────────────────────────────────
+  document.getElementById('submitBtn').addEventListener('click', () => {
+    const name = document.getElementById('nameInput').value.trim();
+    const msg  = document.getElementById('msgInput').value.trim();
+    if (!name || !msg) {
+      shake(document.getElementById('submitBtn'));
+      return;
+    }
+    const now = new Date();
+    const time = now.toLocaleDateString('da-DK', { day:'numeric', month:'long', year:'numeric' }) +
+                 ' · ' + now.toLocaleTimeString('da-DK', { hour:'2-digit', minute:'2-digit' });
+
+    entries.push({ name, msg, photos: [...selectedFiles], time });
+    save();
+    renderEntries();
+
+    // Reset
+    document.getElementById('nameInput').value = '';
+    document.getElementById('msgInput').value  = '';
+    selectedFiles = [];
+    renderPreviews();
+    fileInput.value = '';
+
+    showToast();
+    setTimeout(() => {
+      document.querySelector('.entries-section').scrollIntoView({ behavior: 'smooth' });
+    }, 600);
+  });
+
+  function shake(el) {
+    el.style.animation = 'shake 0.4s ease';
+    el.addEventListener('animationend', () => el.style.animation = '', { once: true });
+  }
+
+  function showToast() {
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 3000);
+  }
+
+  // ─── Lightbox ─────────────────────────────────────────
+  const lightbox = document.getElementById('lightbox');
+  const lbImg    = document.getElementById('lbImg');
+
+  window.openLightbox = function(src) {
+    lbImg.src = src;
+    lightbox.classList.add('open');
+  };
+
+  document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
+  lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+
+  // ─── Shake keyframe ───────────────────────────────────
+  const style = document.createElement('style');
+  style.textContent = `
+    @keyframes shake {
+      0%,100%{transform:translateX(0)}
+      20%{transform:translateX(-6px)}
+      40%{transform:translateX(6px)}
+      60%{transform:translateX(-4px)}
+      80%{transform:translateX(4px)}
+    }
+  `;
+  document.head.appendChild(style);
+
+  // ─── Init ─────────────────────────────────────────────
+  checkSession();
+  load();
+  renderEntries();
+</script>
+</body>
+</html>
